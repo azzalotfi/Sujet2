@@ -8,23 +8,21 @@ __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
-.Python
 
 # Environment variables
 .env
 
 # Jupyter
 .ipynb_checkpoints/
-notebooks/.ipynb_checkpoints/
-
-# pytest cache
-.pytest_cache/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+*.ipynb
 
 # OS
 .DS_Store
 Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Pytest
+.pytest_cache/
