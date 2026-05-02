@@ -1,0 +1,8 @@
+{
+  "methode": "conformal_prediction_split_cv_spatial",
+  "alpha": 0.05,
+  "marge_95_tha": 61.75,
+  "couverture_oof_pct": 94.85,
+  "largeur_ic_moyenne_tha": 123.5,
+  "note": "Marge = quantile 95% des residus absolus OOF par CV spatiale"
+}

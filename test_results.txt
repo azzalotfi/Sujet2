@@ -1,0 +1,98 @@
+﻿.\.venv\Scripts\python.exe : C:\Sujet1\test_scenario.py:1: SyntaxWarning: invalid 
+escape sequence '\S'
+At line:1 char:33
++ ... NG="utf-8" ; .\.venv\Scripts\python.exe test_scenario.py 2>&1 | Out-F ...
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Sujet1\test_...e sequence '\S':Strin 
+   g) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  """
+
+[96m============================================================[0m
+[96m  TEST 1 ΓÇö GET /health[0m
+[96m============================================================[0m
+  [92m[OK][0m  Status HTTP: 200
+  [92m[OK][0m  status = ok: ok
+  [92m[OK][0m  version pr├⌐sente: 1.0.0
+  [92m[OK][0m  modele pr├⌐sent: XGBoost rendement tomate
+
+[96m============================================================[0m
+[96m  TEST 2 ΓÇö GET /api/features[0m
+[96m============================================================[0m
+  [92m[OK][0m  Status HTTP: 200
+  [92m[OK][0m  200 features exactement: 200
+  [92m[OK][0m  Liste non vide: 200 features
+  [92m[OK][0m  Contient 'ratio_sand_clay': 
+
+[96m============================================================[0m
+[96m  TEST 3 ΓÇö POST /api/predire-rendement[0m
+[96m============================================================[0m
+  [92m[OK][0m  Status HTTP: 200
+  [92m[OK][0m  Tonnage > 0: 81.4 t/ha
+  [92m[OK][0m  Tonnage < 300: 81.4 t/ha
+  [92m[OK][0m  IC borne_basse <= tonnage: [19.7, 143.2]
+  [92m[OK][0m  IC tonnage <= borne_haute: [19.7, 143.2]
+  [92m[OK][0m  5 features SHAP: 5 features
+  [92m[OK][0m  SHAP avec impact sign├⌐: 
+  [92m[OK][0m  classe_rendement valide: moyen
+  [92m[OK][0m  date_recolte_estimee pr├⌐sente: 2025-07-29
+
+  [1mPr├⌐diction centrale : 81.4 t/ha[0m
+  IC 95% : [19.7, 143.2] t/ha
+  Classe : MOYEN
+  R├⌐colte estim├⌐e : 2025-07-29
+  Top features SHAP :
+    +0.054  ΓåÉ  ratio_sand_clay
+    +0.022  ΓåÉ  inter_ndvi_gdd_s4
+    -0.021  ΓåÉ  clay
+    +0.021  ΓåÉ  sand
+    +0.020  ΓåÉ  awc
+
+[96m============================================================[0m
+[96m  TEST 4 ΓÇö Imputation features manquantes[0m
+[96m============================================================[0m
+  [92m[OK][0m  Status HTTP: 200
+  [92m[OK][0m  Tonnage > 0 sans features: 85.6 t/ha
+  [92m[OK][0m  IC valides: 
+
+[96m============================================================[0m
+[96m  TEST 5 ΓÇö POST /api/collecte-features (Open-Meteo + SoilGrids)[0m
+[96m============================================================[0m
+  Appel API externe (peut prendre 5-20s)...
+  [92m[OK][0m  Status HTTP: 200
+  [92m[OK][0m  R├⌐ponse en < 25s: 10.4s
+  [92m[OK][0m  NDVI series pr├⌐sente: 11 images
+  [92m[OK][0m  NDVI max > min: max=0.464, min=0.183
+  [92m[OK][0m  M├⌐t├⌐o source remplie: Open-Meteo
+  [92m[OK][0m  M├⌐t├⌐o source Open-Meteo (r├⌐elle ou fallback): Open-Meteo
+  [92m[OK][0m  Temp > 0: 24.76┬░C
+  [92m[OK][0m  ET0 > 0: 694.12 mm
+  [92m[OK][0m  GDD base10 > 0: 1742.2
+  [92m  -> Donnees REELLES Open-Meteo collectees[0m
+  [92m[OK][0m  Sol source remplie: SoilGrids
+  [92m[OK][0m  Sol sand_pct > 0: 42.0%
+  [92m[OK][0m  Sol clay_pct > 0: 24.0%
+  [92m[OK][0m  Sol pH entre 4 et 10: 7.3
+  [92m  -> Donnees REELLES SoilGrids collectees[0m
+
+  D├⌐tails collecte :
+    Centroid    : lat=36.779999999999994, lon=9.819999999999999
+    NDVI max     : 0.464 | min: 0.183 | amplitude: 0.281
+    Temp moy     : 24.76┬░C | Stress: 37 jours | GDD: 1742.2
+    Sol sable    : 42.0% | argile: 24.0% | pH: 7.3
+
+[96m============================================================[0m
+[96m  TEST 6 ΓÇö Validation erreurs input[0m
+[96m============================================================[0m
+  [92m[OK][0m  Body vide ΓåÆ 422: 422
+  [92m[OK][0m  top_n_shap=999 ΓåÆ 422: 422
+
+[96m============================================================[0m
+[96m  R├ëSUM├ë FINAL[0m
+[96m============================================================[0m
+
+  Score : 35/35 tests r├⌐ussis
+  [92m[OK][0m [1mTOUS LES TESTS PASSENT ![0m
+
+============================================================

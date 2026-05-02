@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "ratio_sand_clay",
+    "shap_importance": 0.04309869557619095
+  },
+  {
+    "feature": "et0_mean_s2",
+    "shap_importance": 0.023883329704403877
+  },
+  {
+    "feature": "sand",
+    "shap_importance": 0.023105137050151825
+  },
+  {
+    "feature": "nri_mean_s3",
+    "shap_importance": 0.018075818195939064
+  },
+  {
+    "feature": "ndwi_max_s3",
+    "shap_importance": 0.015156806446611881
+  },
+  {
+    "feature": "delta_ndvi_mean_s3_vs_s2",
+    "shap_importance": 0.015089035965502262
+  },
+  {
+    "feature": "inter_ndvi_gdd_s4",
+    "shap_importance": 0.015078126452863216
+  },
+  {
+    "feature": "delta_ndvi_mean_s2_vs_s1",
+    "shap_importance": 0.01505552139133215
+  },
+  {
+    "feature": "dswi_max_s2",
+    "shap_importance": 0.014174975454807281
+  },
+  {
+    "feature": "ndvi_std_s2",
+    "shap_importance": 0.01380812469869852
+  },
+  {
+    "feature": "nri_max_s3",
+    "shap_importance": 0.012592372484505177
+  },
+  {
+    "feature": "bdod",
+    "shap_importance": 0.01248591672629118
+  },
+  {
+    "feature": "delta_stress_hydrique_s2_vs_s1",
+    "shap_importance": 0.012406461872160435
+  },
+  {
+    "feature": "temp_min_s2",
+    "shap_importance": 0.011954499408602715
+  },
+  {
+    "feature": "ndvi_std_s3",
+    "shap_importance": 0.011899436824023724
+  },
+  {
+    "feature": "ndvi_max_saison",
+    "shap_importance": 0.011457636952400208
+  },
+  {
+    "feature": "nri_mean_s4",
+    "shap_importance": 0.011340438388288021
+  },
+  {
+    "feature": "awc",
+    "shap_importance": 0.010899621061980724
+  },
+  {
+    "feature": "evi_max_s2",
+    "shap_importance": 0.010853513143956661
+  },
+  {
+    "feature": "ndvi_std_s4",
+    "shap_importance": 0.010726278647780418
+  }
+]

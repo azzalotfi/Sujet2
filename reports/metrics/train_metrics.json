@@ -1,0 +1,54 @@
+{
+  "mae_global": 21.715,
+  "rmse_global": 28.033,
+  "mape_global": 33.04,
+  "mape_par_classe": {
+    "faible": 73.25,
+    "moyen": 13.62,
+    "fort": 40.88
+  },
+  "n_parcelles": 194,
+  "n_features": 200,
+  "cv_folds": [
+    {
+      "fold": 0,
+      "n_train": 155,
+      "n_test": 39,
+      "mae": 23.108,
+      "rmse": 30.076,
+      "mape": 40.76
+    },
+    {
+      "fold": 1,
+      "n_train": 155,
+      "n_test": 39,
+      "mae": 20.427,
+      "rmse": 25.231,
+      "mape": 30.56
+    },
+    {
+      "fold": 2,
+      "n_train": 155,
+      "n_test": 39,
+      "mae": 22.749,
+      "rmse": 29.43,
+      "mape": 33.42
+    },
+    {
+      "fold": 3,
+      "n_train": 155,
+      "n_test": 39,
+      "mae": 21.675,
+      "rmse": 28.267,
+      "mape": 33.17
+    },
+    {
+      "fold": 4,
+      "n_train": 156,
+      "n_test": 38,
+      "mae": 20.589,
+      "rmse": 26.859,
+      "mape": 27.13
+    }
+  ]
+}

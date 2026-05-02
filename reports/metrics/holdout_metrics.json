@@ -1,0 +1,12 @@
+{
+  "dataset": "hold_set_07.csv",
+  "n_parcelles": 49,
+  "mae_tha": 24.53,
+  "rmse_tha": 32.35,
+  "mape_global_pct": 58.11,
+  "mape_faible_pct": 168.07,
+  "mape_moyen_pct": 18.45,
+  "mape_fort_pct": 36.95,
+  "couverture_ic95_pct": 89.8,
+  "marge_conformal_tha": 61.7516
+}
